@@ -36,7 +36,7 @@ Este guia visa a utilização do Github para versionamento e armazenamento de c�
 
 As branches base são: **master e dev.**
 
-Sempre que uma nova funcionalidade precisa ser desenvolvida, deverá ser gerada uma nova branch com a nomenclatura nome-do-projeto-idFuncionalidade-nome-da-funcionalidade.
+Sempre que uma nova funcionalidade precisa ser desenvolvida, deverá ser gerada uma nova branch com a nomenclatura **nome-do-projeto-idFuncionalidade-nome-da-funcionalidade**.
 É recomendado que os commits e pushs sejam realizados diariamente para evitar conflitos e gargalos, bem como pulls da branch dev. Sempre que uma branch de novas funcionalidades for desenvolvida e entregue pelo desenvolvimento, deverá ser realizado o pull request desta para a branch de desenvolvimento, ou seja, a branch dev. Assim que a fase ou iteração for concluída, a branch dev pode ir para master se homologada na validação/verificação. Candidata porque o gerente de projetos pode rejeitar a branch  por algum motivo técnico ou de negócio.
 
 # Procedimentos para arquivos sigilosos
