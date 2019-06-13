@@ -32,14 +32,14 @@ Como pode ser observado, ao iniciar uma fase ou iteração, deve-se seguir as ro
 
 Este guia visa a utilização do Github para versionamento e armazenamento de código, respeitando alguns padrões bem como, nome de branchs, padrões de comentários, commits e periodicidade de push request.
 
-# Branches 
+## Branches 
 
 As branches base são: **master e dev.**
 
 Sempre que uma nova funcionalidade precisa ser desenvolvida, deverá ser gerada uma nova branch com a nomenclatura nome-do-projeto-idFuncionalidade-nome-da-funcionalidade.
 É recomendado que os commits e pushs sejam realizados diariamente para evitar conflitos e gargalos, bem como pulls da branch dev. Sempre que uma branch de novas funcionalidades for desenvolvida e entregue pelo desenvolvimento, deverá ser realizado o pull request desta para a branch de desenvolvimento, ou seja, a branch dev. Assim que a fase ou iteração for concluída, a branch dev pode ir para master se homologada na validação/verificação. Candidata porque o gerente de projetos pode rejeitar a branch  por algum motivo técnico ou de negócio.
 
-Procedimentos para arquivos sigilosos
+# Procedimentos para arquivos sigilosos
 
 É importante ressaltar que algum cliente por ventura possa considerar um documento como sigiloso. Desse modo, se para aquele projeto não houver repositórios privados e/ou se não há repositório privado, onde os membros são os mesmos, deverá ser feito um novo, com o seguinte padrão de nomenclatura: nome-do-projeto-siglaEquipe1- siglaEquipe2-siglaEquipeX. 
 Tal repositório deve ser privado e todas as alterações devem passar por autorização da chefia máxima das equipes presentes. Caso necessário, pode ser impedido o uso de push e fork do repositório em questão, para os outros membros. Em caso de saída de algum membro da(s) equipe(s), este deve perder total acesso ao repositório em questão.
@@ -52,12 +52,19 @@ O uso destes containers possibilita a aplicação de mais regras, além do que o
 
 # Baseline
 
-Como baseline é considerada a branch master, toda branch que for homologada e validada gerará uma nova baseline incrementado. 
+Como baseline é considerada a branch master, toda branch que for homologada e validada gerará uma nova baseline incrementada. Uma nova baseline é estabelecida a cada fim de fase ou de uma iteração.
 
-# Versionamento
+# Versões geradas (Releases)
 
 O versionamento do projeto ocorrerá segundo as recomendações do Semantic Versioning (disponível em: https://semver.org/).
 Logo, todas as versões irão possuir três números, da forma: X.X.X. O primeiro número diz a respeito do fim de uma fase ou de uma iteração, considerada uma mudança maior e atualização da baseline do projeto. O segundo número será incrementado a cada fim de atividade, sendo que irá reiniciar a contagem quando iniciada uma nova fase. O terceiro número corresponde a bug-fix, ou seja, correções que foram realizadas.
+
+# Deploy e DevOps
+
+O processo de deploy ocorrerá quando uma nova baseline for estabelecida e/ou quando deve ser lançada um bug-fix.
+Sempre que há um novo deploy é aberto um pull-request da branch **dev** para a branch **master**, pois esta simboliza a versão de produção. 
+Quando aberto o pull-request, é pedido a revisão para todos os membros envolvidos sendo que para ser aprovado e a branch master receber as alterações, é necessário a aprovação de pelo menos metade dos membros e também do gerente de projetos. 
+Isto garante que todas as alterações foram revisadas e aprovadas pela equipe.
 
 # Considerações
 
