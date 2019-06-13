@@ -19,8 +19,12 @@ Contratos de trabalho | Versionado e representado por responsável.
 Para todo o decorrer do processo de software foi idealizado um padrão de gerência de configuração, de modo que se alguma parte do processo for considerada inapta para este padrão, através dos líderes, tal exceção deverá ser tratada do modo que a equipe julgue melhor, desde que o líder geral a aprove e a situação apresentada não esteja descrita neste documento.
 Uma visão geral, pode ser observada logo abaixo, o que permite entender o processo que deverá ser seguido em todo o projeto.
 
+![Fluxograma de nova atividade](https://github.com/time-gerencia/gerencia-de-configuracao/blob/master/documentacao/guidances/Nova%20atividade.png?raw=true)
+
 A cada nova atividade deve ser criada uma nova branch a partida da branch dev. Os membros devem fazer o checkout e além disso estabelecer uma rotina, em que devem ser gerados commits e push’s diários. Quando o(s) membro(s) finalizar(em) a tarefa, deverá ser aberto o pull request para a branch dev. O líder da tarefa analisará, e aceitará o pull request, caso não tenha sido este que tenha feito as alterações, caso for deve-se pedir para os integrantes da equipe e o líder superior a este analisar e tomar os devidos procedimentos. 
 Abaixo se encontra outro diagrama que representa como será abordada a gerência de configuração nas fases ou iterações.
+
+![Fluxograma de Fases](https://github.com/time-gerencia/gerencia-de-configuracao/blob/master/documentacao/guidances/fases.png?raw=true)
 
 Como pode ser observado, ao iniciar uma fase ou iteração, deve-se seguir as rotinas previamente definidas e especificadas no diagrama anterior. Quando todas as atividades estiverem concluídas, deve-se realizar um pull request da branch dev para a branch master, que em seguida passará pela etapa de verificação ou validação especificada em uma atividade da fase ou interação. Caso tal validação seja aceita, deverá ser aceito  o pull request para a master, finalizando a interação ou fase e gerando um novo deploy e em consequência um novo baseline para o projeto. Caso contrário, todas as modificações devem ser realizadas e o procedimento deverá ser realizado novamente.
 
